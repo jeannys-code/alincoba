@@ -1,0 +1,44 @@
+/* ====== GLOBAL PAGE BACKGROUND ====== */
+body {
+    background: linear-gradient(135deg, #1E1E2F 0%, #4ECDC4 100%) !important;
+    color: white !important;
+}
+
+/* ====== MAIN CONTENT AREA (Glass Card) ====== */
+.main > div {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(4px);
+}
+
+/* ====== HEADERS ====== */
+h1, h2, h3, h4 {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+/* ====== SIDEBAR STYLE ====== */
+[data-testid="stSidebar"] {
+    background: #1E1E2F !important;
+    color: white !important;
+}
+[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* ====== BUTTONS ====== */
+.stButton>button {
+    background-color: #4ECDC4 !important;
+    color: #1E1E2F !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+}
+.stButton>button:hover {
+    background-color: #36b4ab !important;
+}
+
+/* ====== SLIDER LABELS ====== */
+.css-1cpxqw2, .css-14xtw13 {
+    color: white !important;
+}
